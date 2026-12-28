@@ -25,6 +25,21 @@
 - Card 22: Started Svelte and web designig for this project 
 
 
+## Sections
+
+This is for the greatest achievements I had this year.
+
+1. Starting Game Dev
+2. Creating Scriblinlife
+3. Haven Mirpurkhas
+4. Watching Doomsday
+
+
+
+
+
+
+
 ## Recap
 I wrote my computer books 
 Got into game dev - Diaper Baby
