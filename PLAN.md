@@ -1,28 +1,28 @@
 # Plan
 
 ## Cards
-- Card 1: Created the class website on Notion - 1st January 2026
-- Card 2: Slept this Ramazan - Feb and March
-- Card 3: Turned 17 yrs old - March 11 2026
-- Card 4: Participated in my first hackathon ever (IBM BOB Hackathon) - May 16
-- Card 5: Got into Hack Club - May 28
-- Card 6: Started my Portfolio website (first hackclb project) - Jun 5
-- Card 7: Created a website in Windows 98 -  Jul 13
-- Card 8: Got into game development and made Diaper Baby - July 27
-- Card 9: Got the coolest ppl I know into coding
-- Card 10: Started and built Scriblinlife - Aug 5 to September 18
-- Card 11: Started watching the Mentallist - ehehe ;p September
-- Card 12: Got selected as PoC for Haven Mirpurkhas - September
-- Card 13: Created Backyard Chase with Kartik, u were the (artist, idea) - Sep 24 to Sep 27
-- Card 14: Ran the Haven Mirpurkhas Instagram (came in top 10), designed so many posts - Sep to Nov
-- Card 15: Ran Workshops in colleges all by myself - October
-- Card 16: Secured AJ College as my venue for Haven Mirpurkhas - October
-- Card 17: Ran the first hackathon in Mirpurkhas - Nov 14 and Nov 15
-- Card 18: Created Campfire with Sana, u were the programming lead - Dec 5
-- Card 19: Created Pizza Junkie with Mohsin, (first 3D game ever) - Dec 13
-- Card 20: Watched Doomsday - Dec 18
-- Card 21: Applied to Fellows HackClub - Dec 24
-- Card 22: Started Svelte and web designig for this project 
+- Card 1: Created the class website on Notion - 1st January 2026 / Winter
+- Card 2: Slept this Ramazan - Feb and March / Spring
+- Card 3: Turned 17 yrs old - March 11 2026 / Spring
+- Card 4: Participated in my first hackathon ever (IBM BOB Hackathon) - May 16 / Summer
+- Card 5: Got into Hack Club - May 28 / Summer
+- Card 6: Started my Portfolio website (first hackclb project) - Jun 5 / Summer 
+- Card 7: Created a website in Windows 98 -  Jul 13 / Summer
+- Card 8: Got into game development and made Diaper Baby - July 27 / Summer
+- Card 9: Got the coolest ppl I know into coding / Summer
+- Card 10: Started and built Scriblinlife - Aug 5 to September 18 / Autumn
+- Card 11: Started watching the Mentallist - ehehe ;p September / Autumn
+- Card 12: Got selected as PoC for Haven Mirpurkhas - September / Autumn
+- Card 13: Created Backyard Chase with Kartik, u were the (artist, idea) - Sep 24 to Sep 27 / Autumn
+- Card 14: Ran the Haven Mirpurkhas Instagram (came in top 10), designed so many posts - Sep to Nov / Autumn
+- Card 15: Ran Workshops in colleges all by myself - October / Autumn
+- Card 16: Secured AJ College as my venue for Haven Mirpurkhas - October / Autumn
+- Card 17: Ran the first hackathon in Mirpurkhas - Nov 14 and Nov 15 / Winter
+- Card 18: Created Campfire with Sana, u were the programming lead - Dec 5 / Winter
+- Card 19: Created Pizza Junkie with Mohsin, (first 3D game ever) - Dec 13 / Winter 
+- Card 20: Watched Doomsday - Dec 18 / Winter
+- Card 21: Applied to Fellows HackClub - Dec 24 / Winter
+- Card 22: Started Svelte and web designig for this project / Winter
 
 
 ## Sections
