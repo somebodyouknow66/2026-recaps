@@ -23,5 +23,10 @@
 		"svelte-check": "^4.7.8",
 		"typescript": "^6.0.3",
 		"vite": "^8.3.8"
+	},
+	"dependencies": {
+		"@tailwindcss/vite": "^4.3.5",
+		"swiper": "^14.6.0",
+		"tailwindcss": "^4.3.5"
 	}
 }

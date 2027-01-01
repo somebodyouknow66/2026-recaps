@@ -6,7 +6,7 @@
 - Card 3: Turned 17 yrs old - March 11 2026 / Spring
 - Card 4: Participated in my first hackathon ever (IBM BOB Hackathon) - May 16 / Summer
 - Card 5: Got into Hack Club - May 28 / Summer
-- Card 6: Started my Portfolio website (first hackclb project) - Jun 5 / Summer 
+- Card 6: Started my Portfolio website (first hackclub project) - Jun 5 / Summer 
 - Card 7: Created a website in Windows 98 -  Jul 13 / Summer
 - Card 8: Got into game development and made Diaper Baby - July 27 / Summer
 - Card 9: Got the coolest ppl I know into coding / Summer
