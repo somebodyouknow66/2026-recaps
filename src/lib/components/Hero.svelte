@@ -10,13 +10,14 @@
         grab-cursor="true"
         loop="true"
         navigation="true"
-        cards-effect-per-slide-offset="8"
-        cards-effect-per-slide-rotate="3"
+        cards-effect-per-slide-offset="4"
+        cards-effect-per-slide-rotate="2"
         class="mx-auto block h-60 w-200"
     >
         {#each cards as card (card.id)}
-        <swiper-slide style="background: {card.color}; color:{card.txt}; border-color: {card.border}" class="flex items-center justify-between gap-6 rounded-xl px-8 shadow-lg font-display text-lg border">{card.title}</swiper-slide>
+        <swiper-slide style="background: {card.color}; color:{card.txt}; border-color: {card.border}" class="flex items-center justify-between gap-6 rounded-xl px-8 shadow-lg font-display text-lg border">{card.title} <span class="text-sm absolute top-2.5 right-4">{card.note}</span></swiper-slide>
         {/each}
+
     </swiper-container>
 
     <p class="font-display text-center text-2xl p-20">A Recap</p>
@@ -62,7 +63,7 @@
 <style>
     swiper-container {
         --swiper-navigation-color: white;
-        --swiper-navigation-size: 20px;
+        --swiper-navigation-size: 25px;
         align-items: center;
     }
 
@@ -70,7 +71,7 @@
     swiper-container::part(button-next){
      background-color: #C7A5D5;
      border-radius: 50%;
-     padding: 20px;
+     padding: 15px;
      margin-left: -30px;
      margin-right: -30px;
     }
