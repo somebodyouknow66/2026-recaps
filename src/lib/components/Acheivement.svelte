@@ -1,10 +1,11 @@
 <script>
 
-let {color, backgroundImg, heading, bodyTxt} = $props();
+let {color, backgroundImg, heading, bodyTxt, picture} = $props();
 
 
 </script>
-<div class="section w-screen h-100 text-white text-display" style="background-color: black; background-image: {backgroundImg}">
-    <span class="text-5xl">This is an example card</span>
-<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur, deserunt soluta esse laborum magni vero sint repellat autem recusandae similique labore accusamus exercitationem eum distinctio, voluptates doloribus aut! Beatae, voluptatum?</p>
+<div class="section w-screen h-100 text-white font-display p-10" style="background-color: {color}; background-image: {backgroundImg}">
+    <span class="text-5xl">{heading}</span>
+<p>{bodyTxt}</p>
+<img src="{picture}" alt="">
 </div>
