@@ -1,6 +1,7 @@
 <svelte:head>
     <link href="https://fonts.googleapis.com/css2?family=Festive&family=Hachi+Maru+Pop&display=swap" rel="stylesheet">
 </svelte:head>
+<body class="bg-cream">
 
 <h1 class="text-4xl font-heading text-center p-20">Goodbye 2026</h1>
 <div class="section">
@@ -23,6 +24,7 @@
 <div class="section">
 
 </div>
+</body>
 <script>
     import {onMount} from 'svelte';
 
