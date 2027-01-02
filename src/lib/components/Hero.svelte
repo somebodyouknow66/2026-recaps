@@ -1,9 +1,9 @@
 <svelte:head>
     <link href="https://fonts.googleapis.com/css2?family=Festive&family=Hachi+Maru+Pop&display=swap" rel="stylesheet">
 </svelte:head>
-<div class="bg-cream">
+<div class="bg-cream w-screen h-screen">
 
-<h1 class="text-4xl font-heading text-center p-20">Goodbye 2026</h1>
+<h1 class="text-8xl font-heading text-center p-20 text-festive">Goodbye 2026</h1>
 <div class="section">
     <swiper-container
         effect="cards"
@@ -12,10 +12,10 @@
         navigation="true"
         cards-effect-per-slide-offset="8"
         cards-effect-per-slide-rotate="3"
-        class="mx-auto block h-80 w-200"
+        class="mx-auto block h-60 w-200"
     >
         {#each cards as card (card.id)}
-        <swiper-slide style="background: {card.color}; color:{card.txt}" class="flex items-center justify-between gap-6 rounded-xl px-10 shadow-lg font-display text-lg">{card.title}</swiper-slide>
+        <swiper-slide style="background: {card.color}; color:{card.txt}" class="flex items-center justify-between gap-6 rounded-xl px-8 shadow-lg font-display text-lg">{card.title}</swiper-slide>
         {/each}
     </swiper-container>
 </div>
