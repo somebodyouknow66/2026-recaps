@@ -1,6 +1,3 @@
-<svelte:head>
-    <link href="https://fonts.googleapis.com/css2?family=Festive&family=Hachi+Maru+Pop&display=swap" rel="stylesheet">
-</svelte:head>
 <div class="bg-cream w-screen h-screen">
 
 <h1 class="text-8xl font-heading text-center p-20 text-festive">Goodbye 2026</h1>
