@@ -58,3 +58,20 @@
         {id: 22, title: "Started Svelte and web designing for this project", note: "Winter", color: "#3084c5", txt: "#caf6f7", border: "#CAF6F7"},
     ];
 </script>
+
+<style>
+    swiper-container {
+        --swiper-navigation-color: white;
+        --swiper-navigation-size: 20px;
+        align-items: center;
+    }
+
+    swiper-container::part(button-prev),
+    swiper-container::part(button-next){
+     background-color: #C7A5D5;
+     border-radius: 50%;
+     padding: 20px;
+     margin-left: -30px;
+     margin-right: -30px;
+    }
+</style>
